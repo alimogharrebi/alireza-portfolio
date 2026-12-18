@@ -74,25 +74,25 @@ const RESUME_DATA = {
   projects: [
     {
       title: "داشبورد فروش Kelebek Tekstil",
-      description: "طراحی سیستم تحلیل فروش برند Perspective در ترکیه با هدف بهینه‌سازی زنجیره تامین و فروش خرده‌فروشی.",
+      description: "طراحی داشبورد فروش شرکت نساجی Kelebek Tekstil برای برند پوشاک Perspective در بازار ترکیه (۲۰۲۴).",
       tags: ["Power BI", "DAX", "Retail"],
       link: "#"
     },
     {
       title: "داشبورد فروش Mad Parfüm",
-      description: "پیاده‌سازی داشبورد مانیتورینگ عملکرد فروش شعب و بازاریابی برای برند مطرح Mad Parfüm.",
+      description: "طراحی و نگه‌داری داشبورد فروش برند عطر Mad Parfüm و زیرمجموعه‌های آن در ترکیه (۲۰۲۳).",
       tags: ["Turkey Market", "Sales Analytics"],
       link: "#"
     },
     {
       title: "داشبورد منابع انسانی نفت ایران",
-      description: "طراحی داشبورد جامع حقوق، دستمزد و تحلیل پرسنلی شرکت ملی پالایش و پخش فرآورده‌های نفتی.",
+      description: "طراحی داشبورد منابع انسانی و حقوق و دستمزد شرکت ملی پالایش و پخش فرآورده‌های نفتی ایران (۱۴۰۲).",
       tags: ["HR BI", "Petroleum Industry"],
       link: "#"
     },
     {
       title: "داشبورد تولید مس ایران",
-      description: "مانیتورینگ لحظه‌ای توقفات و تولید در امور تغلیظ دره‌زار شرکت ملی صنایع مس ایران.",
+      description: "طراحی داشبورد توقفات و تولید امور تغلیظ دره‌زار شرکت ملی صنایع مس ایران (۱۴۰۴).",
       tags: ["Industrial IoT", "Downtime Analysis"],
       link: "#"
     }
@@ -344,63 +344,55 @@ const Education = () => (
 
 const TeachingHistory = () => (
   <section className="py-24 px-4 max-w-6xl mx-auto overflow-hidden">
-    <div className="mb-12">
-      <h2 className="text-3xl md:text-5xl font-black mb-4 flex items-center gap-4">
-        <BookOpen size={40} className="text-emerald-400" /> سوابق تدریس <span className="text-slate-600 text-lg font-medium">۱۴۰۳ - ۱۴۰۴</span>
-      </h2>
-    </div>
-    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-      {[
-        "صنعتی و معدنی گل‌گهر سیرجان - Power BI",
-        "پتروشیمی مارون - داشبوردهای مدیریتی",
-        "پالایشگاه تهران - اکسل پیشرفته",
-        "نفت ستاره خلیج فارس - پایگاه داده",
-        "شرکت مس سرچشمه - Power BI",
-        "نفت و گاز پارس - تحلیل داده",
-        "همراه اول (روبیکا) - اکسل کاربردی",
-        "بانک صادرات ایران - هوش تجاری",
-        "مجتمع گاز پارس جنوبی - برنامه‌نویسی",
-        "شرکت فولاد خوزستان - Power BI",
-        "جهاد دانشگاهی صنعتی شریف - پایتون",
-        "پژوهشگاه فضایی ایران - Power BI"
-      ].map((course, i) => (
-        <div key={i} className="flex items-center gap-3 p-4 glass rounded-2xl border border-white/5 text-sm text-slate-300">
-          <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />
-          {course}
-        </div>
-      ))}
-    </div>
-    <div className="mt-8 text-center text-slate-500 text-sm italic">
-      + بیش از ۱۸۰ دوره آموزشی دیگر در بازه زمانی ۱۳۹۳ تا ۱۴۰۳
-    </div>
+    <div className="mb-12"><h2 className="text-3xl md:text-5xl font-black mb-4 flex items-center gap-4"><BookOpen size={40} className="text-emerald-400" /> سوابق تدریس</h2><p className="text-slate-400">تجربه آموزش سازمانی و تخصصی از ۱۳۹۳ تا ۱۴۰۵؛ برای مدیران، کارشناسان و کارکنان صنایع مختلف.</p></div>
+    <h3 className="text-xl font-bold mb-4">محورهای آموزشی</h3><div className="grid md:grid-cols-2 gap-4 mb-12">{["داشبوردهای مدیریتی و Power BI و DAX", "تحلیل داده با Excel و Power BI", "اکسل پیشرفته با رویکرد مالی، حسابداری و منابع انسانی", "کاربرد Power BI در کنترل پروژه", "Access و طراحی پایگاه داده", "Python و برنامه‌نویسی", "ابزارهای کاربردی هوش مصنوعی و بهره‌وری دیجیتال", "تفکر سیستمی، فرآیندهای کسب‌وکار و مدیریت عملکرد"].map((x,i)=><div key={i} className="flex items-center gap-3 p-4 glass rounded-2xl border border-white/5 text-sm text-slate-300"><CheckCircle2 size={16} className="text-emerald-500 shrink-0"/>{x}</div>)}</div>
+    <h3 className="text-xl font-bold mb-4">برخی از سازمان‌های میزبان</h3><div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">{["شرکت معدنی و صنعتی گل‌گهر", "شرکت ملی صنایع مس ایران", "شرکت ملی پالایش و پخش فرآورده‌های نفتی", "شرکت نفت و گاز پارس", "مجتمع گاز پارس جنوبی", "پتروشیمی مارون", "شرکت مهندسی و توسعه گاز ایران", "مرکز همکاری‌های تحول و پیشرفت ریاست جمهوری", "سازمان اقتصاد مقاومتی ارتش", "بانک صادرات ایران", "شرکت خطوط لوله و مخابرات نفت", "هیربد نیرو", "جهان فولاد سیرجان", "کرمان موتور", "سیمان شهرکرد", "جهاد دانشگاهی صنعتی شریف"].map((x,i)=><div key={i} className="p-4 glass rounded-xl border border-white/5 text-sm text-slate-300">{x}</div>)}</div>
+    <p className="mt-8 text-slate-500 text-sm">سوابق شامل دوره‌های متعدد تخصصی در بازه‌های ۱۳۹۳ تا ۱۴۰۵ است؛ فهرست بالا گزیده‌ای از موضوعات و سازمان‌هاست.</p>
   </section>
 );
 
 const Projects = () => (
-  <section id="projects" className="py-24 px-4 max-w-6xl mx-auto">
-    <div className="flex justify-between items-end mb-16">
-      <h2 className="text-3xl md:text-5xl font-black">پروژه‌های <span className="text-blue-400">منتخب</span></h2>
-      <button className="text-blue-400 flex items-center gap-2 font-bold">نمونه‌های بیشتر <ExternalLink size={18} /></button>
-    </div>
-    <div className="grid md:grid-cols-2 gap-8">
-      {RESUME_DATA.projects.map((p, i) => (
-        <motion.div key={i} whileHover={{ y: -10 }} className="glass rounded-[2.5rem] overflow-hidden group border border-white/5">
-          <div className="h-48 bg-slate-900 flex items-center justify-center p-12">
-            <BarChart3 size={80} className="text-slate-800 group-hover:text-blue-500/20 transition-all duration-500" />
-          </div>
-          <div className="p-8">
-            <h3 className="text-2xl font-bold mb-4">{p.title}</h3>
-            <p className="text-slate-400 mb-6 line-clamp-2">{p.description}</p>
-            <div className="flex flex-wrap gap-2">
-              {p.tags.map((t, j) => <span key={j} className="text-[10px] font-bold px-3 py-1 bg-white/5 rounded-full text-blue-400">{t}</span>)}
-            </div>
-          </div>
-        </motion.div>
-      ))}
-    </div>
-  </section>
+  <section id="projects" className="py-24 px-4 max-w-6xl mx-auto"><div className="mb-12"><h2 className="text-3xl md:text-5xl font-black">پروژه‌های <span className="text-blue-400">منتخب</span></h2><p className="text-slate-400 mt-4">نمونه‌هایی از راهکارهای داده و داشبوردهای مدیریتی در حوزه‌های منابع انسانی، تولید، فروش و کنترل پروژه.</p></div><div className="grid md:grid-cols-2 gap-8">{RESUME_DATA.projects.map((p,i)=><motion.div key={i} whileHover={{y:-6}} className="glass rounded-[2rem] overflow-hidden border border-white/5"><div className="h-36 bg-slate-900 flex items-center justify-center"><BarChart3 size={64} className="text-blue-500/40"/></div><div className="p-7"><h3 className="text-xl font-bold mb-3">{p.title}</h3><p className="text-slate-400 leading-8">{p.description}</p><div className="flex flex-wrap gap-2 mt-5">{p.tags.map((t,j)=><span key={j} className="text-xs px-3 py-1 bg-white/5 rounded-full text-blue-300">{t}</span>)}</div></div></motion.div>)}</div></section>
 );
-
+const PublicationsAndCertifications = () => {
+  const certificates = [
+    "Neural Networks and Deep Learning — DeepLearning.AI, Coursera",
+    "Introduction to TensorFlow for AI, ML, and Deep Learning — DeepLearning.AI, Coursera",
+    "Advanced Computer Vision with TensorFlow — DeepLearning.AI, Coursera",
+    "Sequences, Time Series and Prediction — TensorFlow Developer Certificate, Coursera",
+    "Custom and Distributed Training with TensorFlow — DeepLearning.AI, Coursera",
+    "Custom Models, Layers, and Loss Functions with TensorFlow — DeepLearning.AI, Coursera",
+    "Reinforcement Learning Specialization — University of Alberta / Amii, Coursera",
+    "Convolutional Neural Networks — DeepLearning.AI, Coursera",
+    "Convolutional Neural Networks in TensorFlow — Coursera",
+    "A Complete Reinforcement Learning System — University of Alberta / Amii, Coursera",
+    "Fundamentals of Reinforcement Learning — University of Alberta / Amii, Coursera",
+    "MATLAB Wireless Communications Onramp — MathWorks",
+    "MATLAB Signal Processing Onramp — MathWorks",
+    "Prediction and Control with Function Approximation — University of Alberta / Amii, Coursera",
+    "Introduction to Machine Learning in Production — DeepLearning.AI, Coursera",
+    "Introduction to Data Science in Python — Coursera",
+    "Sample-based Learning Methods — University of Alberta / Amii, Coursera",
+    "How Google does Machine Learning — Google Cloud, Coursera",
+    "Exploratory Data Analysis for Machine Learning — IBM, Coursera",
+    "Analyze Datasets and Train ML Models using AutoML — DeepLearning.AI / AWS, Coursera",
+    "Python for Data Science and AI — IBM, Coursera",
+    "Introduction to Data Science in Python — University of Michigan, Coursera"
+  ];
+  return (
+    <section className="py-24 px-4 max-w-6xl mx-auto">
+      <h2 className="text-3xl md:text-5xl font-black mb-12">پژوهش‌ها و <span className="text-blue-400">گواهی‌ها</span></h2>
+      <div className="grid lg:grid-cols-2 gap-10">
+        <div className="glass p-8 rounded-3xl border border-white/5">
+          <h3 className="text-2xl font-bold mb-6">مقالات و ارائه‌های علمی</h3>
+          <article className="mb-7"><p className="text-slate-300 leading-8">Mogharabi, A., Taghizadeh, A., Manochehri, K. (2024). “Hierarchical Agglomerative Clustering-Based Connectivity Restoration Approach in Mobile Wireless Sensor and Robot Networks.” <i>Wireless Personal Communications.</i></p><a className="text-blue-400 underline underline-offset-4" href="https://doi.org/10.1007/s11277-024-11575-5" target="_blank" rel="noreferrer">DOI: 10.1007/s11277-024-11575-5</a></article>
+          <article><p className="text-slate-300 leading-8">Mogharabi, A. (2021). “Lost Connectivity Restoration in Partitioned Wireless Sensor Networks using Hierarchical Agglomerative Clustering.” 26th International Computer Conference, Computer Society of Iran, Tehran, 3–4 March 2021.</p></article>
+        </div>
+        <div className="glass p-8 rounded-3xl border border-white/5"><h3 className="text-2xl font-bold mb-6">گواهی‌های تخصصی</h3><ul className="space-y-3 max-h-[34rem] overflow-y-auto pl-2">{certificates.map((item,i)=><li key={i} className="flex gap-3 text-sm text-slate-300 leading-7"><CheckCircle2 size={16} className="text-emerald-400 shrink-0 mt-1.5"/>{item}</li>)}</ul></div>
+      </div>
+    </section>
+  );
+};
 const Footer = () => (
   <footer className="py-12 border-t border-white/5 text-center">
     <div className="w-12 h-12 bg-blue-600 rounded-xl mx-auto flex items-center justify-center text-white font-black text-xl mb-4">A</div>
@@ -423,6 +415,7 @@ const App = () => (
     <Skills />
     <TeachingHistory />
     <Projects />
+    <PublicationsAndCertifications />
     <AIChat />
     <Footer />
   </div>
